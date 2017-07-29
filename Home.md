@@ -1,7 +1,7 @@
-### 后端模块
-  #### 系统用户
+### 后端系统
 
-- [addNtqUser](backend/ntqUser/add) ```新增系统用户```
-- [前端模块](frontEnd)
+#### 系统用户篇
+
+ - [addNtqUser](NtqUser/add)```新增系统用户```
 
  
